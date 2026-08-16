@@ -1,0 +1,64 @@
+# ── Build artifacts (CMake / C++) ─────────────────────────────
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+*.dylib
+*.out
+
+# ── Python ────────────────────────────────────────────────────
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+*.egg
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ── Data (raw market data should not be in git) ──────────────
+data/raw/*.csv
+data/raw/dirty/
+data/validated/
+data/quarantine/
+data/manifest.json
+*.parquet
+*.csv
+!tests/**/*.csv
+
+# ── Test temp dirs ───────────────────────────────────────────
+tests/tmp_integration/
+
+# ── IDE / editor ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.cproject
+.settings/
+
+# ── OS junk ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs & run manifests ─────────────────────────────────────
+*.log
+logs/
+
+# ── Miscellaneous ────────────────────────────────────────────
+*.bak
+*.tmp
+.env
+.env.*
+CLAUDE.md
